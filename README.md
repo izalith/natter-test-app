@@ -1,6 +1,6 @@
 # E-Commerce Scraper
 
-A CLI application that scrapes product data from an e-commerce test site and outputs JSON.
+A CLI application written in **Kotlin** that scrapes product data from an e-commerce test site and outputs JSON.
 
 ## Usage
 
